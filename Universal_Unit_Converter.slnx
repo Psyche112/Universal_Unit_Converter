@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Universal_Unit_Converter/Universal_Unit_Converter.vcxproj" Id="fa30dfb7-a57b-4c21-9442-386885b789b8" />
+</Solution>
